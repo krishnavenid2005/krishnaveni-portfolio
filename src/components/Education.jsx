@@ -31,8 +31,8 @@ function Education() {
       style={{
         backgroundImage: `
       linear-gradient(
-rgba(2,8,23,0.88),
-rgba(2,8,23,0.92)
+rgba(2,8,23,0.55),
+rgba(2,8,23,0.60)
       ),
       url(${educationBg})
     `,

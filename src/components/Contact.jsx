@@ -1,8 +1,24 @@
+import contactBg from "../assets/contact-bg.png";
 import { FaEnvelope, FaPhone, FaGithub, FaLinkedin } from "react-icons/fa";
 
 function Contact() {
   return (
-    <section className="contact" id="contact">
+    <section
+  id="contact"
+  className="contact"
+  style={{
+    backgroundImage: `
+      linear-gradient(
+        rgba(2,8,23,0.80),
+        rgba(2,8,23,0.80)
+      ),
+      url(${contactBg})
+    `,
+   backgroundPosition: "center 70%",
+   backgroundPosition: "center 30%",
+    backgroundRepeat: "no-repeat",
+  }}
+>
       <h2>Contact Me</h2>
 
       <div className="contact-grid">

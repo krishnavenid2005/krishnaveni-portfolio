@@ -1,3 +1,4 @@
+import certificateBg from "../assets/certificate-bg.png";
 function Certificates() {
   const certificates = [
     {
@@ -18,7 +19,22 @@ function Certificates() {
   ];
 
   return (
-    <section className="certificates" id="certificates">
+    <section
+  id="certificates"
+  className="certificates"
+  style={{
+    backgroundImage: `
+      linear-gradient(
+       rgba(2,8,23,0.60),
+rgba(2,8,23,0.60)
+      ),
+      url(${certificateBg})
+    `,
+    backgroundSize: "cover",
+    backgroundPosition: "center",
+    backgroundRepeat: "no-repeat",
+  }}
+>
       <h2>Certifications</h2>
 
       <div className="certificate-grid">

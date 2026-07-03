@@ -1,7 +1,19 @@
+import skillsBg from "../assets/skills-bg.png";
 function Skills() {
   return (
-    <section className="skills" id="skills">
-
+<section
+  id="skills"
+  className="skills"
+  style={{
+    backgroundImage: `
+      linear-gradient(
+      rgba(0,0,0,0.15),
+rgba(0,0,0,0.15)
+      ),
+      url(${skillsBg})
+    `,
+  }}
+>
       <h2>Professional Skills</h2>
 
       <div className="skill-category">
@@ -57,7 +69,6 @@ function Skills() {
           <span>RBAC</span>
         </div>
       </div>
-
     </section>
   );
 }

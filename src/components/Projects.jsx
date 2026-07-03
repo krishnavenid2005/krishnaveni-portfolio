@@ -1,3 +1,5 @@
+
+import projectsBg from "../assets/featured-projects-bg.png";
 import { FaGithub } from "react-icons/fa";
 function Projects() {
   const projects = [
@@ -37,7 +39,22 @@ function Projects() {
   ];
 
   return (
-    <section className="projects" id="projects">
+    <section
+      id="projects"
+      className="projects"
+      style={{
+     backgroundImage: `
+linear-gradient(
+rgba(2,8,23,0.55),
+rgba(2,8,23,0.55)
+),
+url(${projectsBg})
+`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundRepeat: "no-repeat",
+      }}
+    >
       <h2>Featured Projects</h2>
 
       <div className="projects-grid">

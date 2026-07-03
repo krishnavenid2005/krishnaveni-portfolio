@@ -1,3 +1,5 @@
+
+import experienceBg from "../assets/experience-bg.png";
 function Experience() {
   const experiences = [
     {
@@ -23,7 +25,19 @@ function Experience() {
   ];
 
   return (
-    <section className="experience" id="experience">
+<section
+  id="experience"
+  className="experience"
+  style={{
+    backgroundImage: `
+      linear-gradient(
+        rgba(0,0,0,0.60),
+        rgba(0,0,0,0.60)
+      ),
+      url(${experienceBg})
+    `,
+  }}
+>
       <h2>Internships & Experience</h2>
 
       <div className="timeline">
