@@ -4,7 +4,7 @@ function Experience() {
   const experiences = [
     {
       year: "Jan 2026 - Present",
-      role: "Backend Developer Intern",
+      role: "PHP Developer",
       company: "BudgetAppStudio, Coimbatore",
       desc: "Developed backend functionalities using PHP and MySQL, including database integration, CRUD operations and server-side logic for web applications.",
     },

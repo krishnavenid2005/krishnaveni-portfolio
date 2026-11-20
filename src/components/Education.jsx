@@ -6,7 +6,7 @@ function Education() {
       title: "B.Tech Information Technology",
       institute: "KSR Institute of Engineering and Technology, Tiruchengode",
       year: "2022 - 2026",
-      score: "CGPA: 8.23 (Till 7th Semester)",
+      score: "CGPA: 7.95",
     },
     {
       icon: "🏫",
